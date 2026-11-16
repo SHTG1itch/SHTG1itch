@@ -23,17 +23,14 @@
 
 ## Current Projects
 
-<p align="center">
-  <strong>🏆 <a href="https://github.com/SHTG1itch/The-Formula-of-Formula-1">The Formula of Formula 1</a></strong><br>
-  <em>A data-driven Formula 1 research and prediction project investigating what drives success in racing.</em>
-</p>
-
-- 📊 Analyzes driver skill vs. car performance across **2018–2025** using FastF1 timing data
-- 🧠 Builds a three-model machine-learning ensemble with Bayesian post-processing to predict World Drivers' Championship outcomes
-- 🏁 Measures the impact of the **2021 cost cap** and tests lap-time convergence across the field
-- 🔬 Uses leakage-safe feature engineering, leave-one-season-out validation, and walk-forward Plackett–Luce updating
-- 📈 Includes reproducible preprocessing, backtesting, visualizations, trained model artifacts, and a full written research report
-- 🐍 Built with **Python** for data engineering, statistical modeling, machine learning, and Formula 1 analysis
+- ### 🏆 [The Formula of Formula 1](https://github.com/SHTG1itch/The-Formula-of-Formula-1)
+  A data-driven Formula 1 research and prediction project investigating what drives success in racing:
+  - 📊 Analyzes driver skill vs. car performance across **2018–2025** using FastF1 timing data
+  - 🧠 Builds a three-model machine-learning ensemble with Bayesian post-processing to predict World Drivers' Championship outcomes
+  - 🏁 Measures the impact of the **2021 cost cap** and tests lap-time convergence across the field
+  - 🔬 Uses leakage-safe feature engineering, leave-one-season-out validation, and walk-forward Plackett–Luce updating
+  - 📈 Includes reproducible preprocessing, backtesting, visualizations, trained model artifacts, and a full written research report
+  - 🐍 Built with **Python** for data engineering, statistical modeling, machine learning, and Formula 1 analysis
 
 - ### 🏁 [F1-ELO-Rankings](https://f1.clouddev.cc)
   Interactive Formula 1 driver rankings powered by ELO ratings:
