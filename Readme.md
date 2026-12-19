@@ -103,6 +103,7 @@
   - Maps room resonances and combines measurements from several listening positions to tune bass response
   - Plays **WAV** and **FLAC** files with EQ bypass for quick comparisons
   - Runs **blind listening tests** so you can compare settings without seeing which one is active
+  - Built with **Python** for the desktop interface and calibration algorithms, **C++** for real-time audio processing, and **PowerShell** for Windows builds and packaging
 
 ---
 
