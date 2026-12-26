@@ -23,15 +23,6 @@
 
 ## Current Projects
 
-- ### [RaceVue](https://github.com/SHTG1itch/RaceVue) (Private)
-  An autonomous racing simulator that shows how the racing line and braking points change with the car and weather.
-  - Simulates flying laps on **25 circuits** or a custom track
-  - Models six car classes, from **Formula 1** and **WEC Hypercar** to **GT3** and **GT4**
-  - Uses local weather from **Open-Meteo** to estimate track grip
-  - Compares simulated braking points and speed traces with real **OpenF1** telemetry from dry and wet sessions
-  - Lets you replay a lap and inspect each braking zone on an interactive track map
-  - Built with **JavaScript**, **HTML**, and **CSS** to run directly in the browser
-
 - ### [The Formula of Formula 1](https://github.com/SHTG1itch/The-Formula-of-Formula-1)
   A data-driven Formula 1 research and prediction project investigating what drives success in racing:
   - Analyzes driver skill vs. car performance across **2018–2025** using FastF1 timing data
@@ -113,6 +104,15 @@
   - Plays **WAV** and **FLAC** files with EQ bypass for quick comparisons
   - Runs **blind listening tests** so you can compare settings without seeing which one is active
   - Built with **Python** for the desktop interface and calibration algorithms, **C++** for real-time audio processing, and **PowerShell** for Windows builds and packaging
+
+- ### [RaceVue](https://github.com/SHTG1itch/RaceVue) (Private)
+  An autonomous racing simulator that shows how the racing line and braking points change with the car and weather.
+  - Simulates flying laps on **25 circuits** or a custom track
+  - Models six car classes, from **Formula 1** and **WEC Hypercar** to **GT3** and **GT4**
+  - Uses local weather from **Open-Meteo** to estimate track grip
+  - Compares simulated braking points and speed traces with real **OpenF1** telemetry from dry and wet sessions
+  - Lets you replay a lap and inspect each braking zone on an interactive track map
+  - Built with **JavaScript**, **HTML**, and **CSS** to run directly in the browser
 
 ---
 
